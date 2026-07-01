@@ -1,10 +1,17 @@
 import React, { useContext } from 'react'
 import NavBar from './components/NavBar'
 import SideBar from './components/SideBar'
-import Dashboard from './components/Dashboard'
+import Dashboard from './pages/Dashboard'
 import ThemeToggler from './components/ThemeToggler'
 import { AuthContext } from './context/AuthContext'
 import useWindowSize from './hooks/useWindowSize'
+import { Route, Routes } from 'react-router-dom'
+import Home from './pages/Home'
+import About from './pages/About'
+import ItemDetails from './pages/ItemDetails'
+import TodoApp from './components/TodoApp'
+import Contact from './pages/Contact'
+
 
 export default function App() {
 
@@ -29,11 +36,16 @@ console.log(windowSize);
     <SideBar />
    </aside>
    <section>
-    <Dashboard />
-   </section>
-   <section>
     <ThemeToggler />
    </section>
+<Routes>
+  <Route path='/' element={<Home />}/>
+  <Route path='/about' element={<About />} />
+  <Route path='/dashboard' element={<Dashboard />}/>
+  <Route path='/contact' element={<Contact/>}/>
+<Route path="/dashboard/item/:itemId" element={<ItemDetails />} /></Routes>
+
+<TodoApp />
 
    </>
   )

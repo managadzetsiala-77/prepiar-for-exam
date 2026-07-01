@@ -1,15 +1,26 @@
+import { NavLink } from "react-router-dom";
+
 export default function NavBar() {
   return (
     <div>
       <ul className="flex items-center justify-end gap-10">
         <li>
-          <a href="">Home</a>
+          <NavLink to={"/"}  className={({ isActive }) =>
+    isActive ? "text-red-500 font-bold" : ""
+  }>Home</NavLink>
         </li>
         <li>
-          <a href="">About</a>
+        <NavLink to={"/about"}  className={({ isActive }) =>
+    isActive ? "text-red-500 font-bold" : ""
+  }>About</NavLink>
         </li>
         <li>
-          <a href="">Contact</a>
+        <NavLink to={"/dashboard"}  className={({ isActive }) =>
+    isActive ? "text-red-500 font-bold" : ""
+  }>Dashboard</NavLink>
+        </li>
+        <li>
+          <NavLink to={"/contact"}>Contact</NavLink>
         </li>
       </ul>
     </div>

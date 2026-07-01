@@ -1,4 +1,4 @@
-import ContentList from "./ContentList"
+import ContentList from "../components/ContentList"
 
 
 const muvieData =[{
@@ -6,28 +6,28 @@ const muvieData =[{
     title: "Spiderman",
     author: "marvel",
     director: "Stan Lee",
-    rating: "9.0"
+    rating: 9.0
 },
 {
     id: 2,
     title: "Spiderman 2",
     author: "marvel",
     director: "Stan Lee",
-    rating: "8.0"
+    rating: 8.0
 },
 {
     id: 3,
     title: "Spiderman 3",
     author: "marvel",
     director: "Stan Lee",
-    rating: "7.5"
+    rating: 7.5
 },
 {
     id: 4,
     title: "Spiderman 4",
     author: "marvel",
     director: "Stan Lee",
-    rating: "6.5"
+    rating: 6.5
 },
 ]
 
